@@ -818,7 +818,7 @@ Resim boyutları şu şekilde olmalıdır:
     <string name="allow">İzin ver</string>
     <string name="details">Detaylar</string>
     <string name="hide">Gizle</string>
-    <string name="hidden">Gizli</string>
+    <string name="hidden">Gizlendi</string>
     <string name="unhide">Gizliliği kaldır</string>
     <string name="unhide_done">Gösterildi</string>
     <string name="logs">Günlükler</string>
